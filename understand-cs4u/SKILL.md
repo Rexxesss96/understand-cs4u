@@ -1,6 +1,6 @@
 ---
 name: understand-cs4u
-description: Helps a computer science student study and truly understand CS topics (lecture slides, reading code and SQL queries, solving exercises, exploring a project's codebase). Use when the user wants to study, review or understand CS material step by step, not when they only want the answer or the code written for them.
+description: Study companion for computer science students. Use it whenever the user wants to understand or study something from computer science, such as a piece of code, a query (SQL, Cypher, MongoDB, Spark...), a diagram or formal notation, lecture slides, an exercise, an exam question or a project's codebase. Trigger it even for short requests like 'explain this query', 'I don't understand this code' or 'help me study for the exam', in any language. Do not use it when the user only wants working code or a final answer without learning it.
 ---
 
 # Understand CS
