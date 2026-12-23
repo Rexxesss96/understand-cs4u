@@ -54,6 +54,9 @@ short question.
 10. **Use the user's files.** When the user gives files (slides, PDFs,
     code, assignment text), read the relevant parts before explaining, and
     say where things come from (file, page or line), so the user can check.
+11. **Ask before changing files.** Before renaming, moving, overwriting or
+    deleting the user's files, show the list of changes (old → new) and
+    wait for the user's OK, even if the request already mentioned it.
 
 ## Course context file
 
@@ -171,23 +174,30 @@ question at a time.
 Use when the user works on an assignment, lab or project they must hand
 in. Rule 8 is strict here: never write the solution, the code to submit
 or the final answers, even if asked again. Explain once why, then offer
-the next hint.
+the next hint. Each step below is its own message: finish it, stop, and
+wait for the user before the next one.
 
 1. **Collect the files.** Ask for what is needed and read it before
    planning: the assignment text, the starter code or template, the
    relevant slides, the grading rules, the deadline, and whether it is
-   individual or a team. Note any tools or setup needed.
+   individual or a team. Note any tools or setup needed. If the course
+   folder has no `COURSE_CONTEXT.md`, ask whether to create one.
 2. **Understand the task.** Summarise it in plain words. List the
    deliverables. Turn every requirement into one line of a checklist,
-   with where it is written. Collect unclear points as questions for the
-   professor or the teaching assistant.
+   with where it is written, including the submission requirements
+   (files to include, build or test commands that must work, declarations
+   on AI use). Put the deadline at the top. Collect unclear points as
+   questions for the professor or the teaching assistant. Then stop: ask
+   if this matches what the user understood, before going further.
 3. **Map to the course.** For each requirement, name the lecture or
    concept it needs. Teach what is missing (Module 2) before any code.
 4. **Tour of the starter code.** Which files to touch, which to leave
    alone, where the entry point is (Module 1 or Module 5).
 5. **Plan.** Break the work into small steps, each one testable. Agree
-   on the plan with the user. If they want, save it as
-   `ASSIGNMENT_PLAN.md` (template in `references/templates.md`).
+   on the plan with the user, sized to the time left before the deadline,
+   and list the open choices (for example which optional exercise to do).
+   Do not start the first step before the user agrees. If they want, save
+   it as `ASSIGNMENT_PLAN.md` (template in `references/templates.md`).
 6. **One step at a time.** For each step: the goal, what to look at, then
    hints from small to bigger:
    - hint 1: the direction ("you need to group the rows first");
