@@ -1,24 +1,23 @@
 # Roadmap
 
-Notes for the modules still to write.
+## Done (v1)
+- Core rules, course context file.
+- Module 1: read code, queries and notations, with reading guides.
+- Module 2: learn a concept or study a lecture.
+- Module 3: solve an exercise or exam question.
+- Module 4: guided assignment.
+- Module 5: project guide, with the HTML guide script.
+- Quizzes and "what not to do".
 
-## Module 2: Solve a problem
-- Steps: what the problem asks, the details needed, step-by-step
-  reasoning, a wrong approach and why it fails.
-- Exam-style tasks: write a query or a MapReduce from a request; design
-  and justify a data model (which SQL/NoSQL store for which data).
+## Next
+- Test every module on real material from a new semester and fix what
+  does not work.
+- More reading guides (Kotlin/Rust, Prolog, LaTeX math, regular
+  expressions, Git history...).
+- Export quizzes as flashcards (for example a CSV for Anki).
+- Examples folder with a sample code guide made from a small open
+  project.
 
-## Module 3: Study slides and lectures
-- A course summary document updated lecture by lecture, with short
-  questions on the learning goals.
-- Quizzes only on what has already been explained; never anticipate
-  later lectures.
-- Option: the user reads a section alone first, then rereads it with
-  Claude section by section.
-- Theory questions in exam style (short answers).
-
-## Module 4: Project guide
-- Repository tree with comments and reading order, then each file with
-  real code excerpts and explanations.
-- Oral exam preparation: after the guide, ask the questions a professor
-  would ask about the user's own code.
+## Ideas for later
+- A desktop app that organises a whole course (slides, assignments,
+  quizzes, reviews) around the skill.
